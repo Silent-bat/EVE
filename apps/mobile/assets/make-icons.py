@@ -17,6 +17,8 @@ resolution caveat.
 import os
 from PIL import Image
 
+import utils.transport
+import utils.session
 ASSETS = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ASSETS, "EVElogo1.png")
 
